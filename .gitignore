@@ -1,0 +1,41 @@
+```
+# Gradle
+.gradle/
+build/
+
+# Kotlin
+*.class
+*.kotlin_metadata
+*.kotlin_built
+*.kt.*
+
+# Dependencies
+libs/
+!libs/**
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+```
